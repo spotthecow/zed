@@ -194,6 +194,7 @@ members = [
     "crates/util",
     "crates/util_macros",
     "crates/vercel",
+    "crates/video_player",
     "crates/vim",
     "crates/vim_mode_setting",
     "crates/which_key",
@@ -425,6 +426,7 @@ ui_prompt = { path = "crates/ui_prompt" }
 util = { path = "crates/util" }
 util_macros = { path = "crates/util_macros" }
 vercel = { path = "crates/vercel" }
+video_player = { path = "crates/video_player" }
 vim = { path = "crates/vim" }
 vim_mode_setting = { path = "crates/vim_mode_setting" }
 which_key = { path = "crates/which_key" }
